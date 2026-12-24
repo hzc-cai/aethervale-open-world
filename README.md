@@ -1,3 +1,9 @@
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/hzc-cai/aethervale-open-world/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/hzc-cai/aethervale-open-world/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+
+Entered in make.fun's [Make the best open world game](https://make.fun/bounty/best-open-world-game-20261224-0000) bounty.
+
 # Aethervale — An Open World in One File
 
 A procedurally generated open-world exploration game that lives in a **single
