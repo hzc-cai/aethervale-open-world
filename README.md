@@ -1,7 +1,7 @@
 # Aethervale — An Open World in One File
 
 A procedurally generated open-world exploration game that lives in a **single
-`index.html`** (~83 KB). No assets, no images, no fonts, no libraries, no CDN —
+`game/index.html`** (~83 KB). No assets, no images, no fonts, no libraries, no CDN —
 every tree, wave, rooftop and sunset is drawn with code at runtime.
 Just open the file in a browser and wander.
 
@@ -81,5 +81,6 @@ dust, and your lantern comes out at night.
 
 ## Run it
 
-Open `index.html` in any modern browser. That's all — it works offline,
-from `file://`, with no build step and no server.
+Open `game/index.html` in any modern browser, or run `node serve.ts` and
+visit http://localhost:8080. That's all — it works offline, with no build
+step and no network requests.
